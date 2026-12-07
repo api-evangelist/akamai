@@ -72,7 +72,7 @@ Akamai is a global content delivery network (CDN), cloud services, and cybersecu
 
 Everything profiled for Akamai is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/akamai/](https://apis.io/providers/akamai/)** — or go straight to one of the APIs or properties below.
 
-### APIs (203)
+### APIs (204)
 
 - [Akamai Access Revocation API](https://apis.io/apis/akamai/akamai-access-revocation-api/) — Adaptive Media Delivery supports Token Authentication. You can apply it to generate unique tokens and include them in requests for your content. Akamai…
 - [Akamai Adaptive Acceleration API](https://apis.io/apis/akamai/akamai-adaptive-acceleration-api/) — The Adaptive Acceleration service takes advantage of the Server Push feature thats available with the HTTP/2 protocol, and Automatic Preconnect to increase…
@@ -142,7 +142,6 @@ Everything profiled for Akamai is published on APIs.io rather than in this repos
 - [Akamai Access tokens API](https://apis.io/apis/akamai/akamai-access-tokens-api/) — The Access tokens API from Akamai — 2 operation(s) for access tokens.
 - [Akamai Activation history API](https://apis.io/apis/akamai/akamai-activation-history-api/) — Get the activation history for a configuration.
 - [Akamai Activation status API](https://apis.io/apis/akamai/akamai-activation-status-api/) — Get status information about your activations and activation requests.
-- [Akamai Activations API](https://apis.io/apis/akamai/akamai-activations-api/) — Manage your security configuration activations.
 - [Akamai Active property hostnames API](https://apis.io/apis/akamai/akamai-active-property-hostnames-api/) — The Active property hostnames API from Akamai — 2 operation(s) for active property hostnames.
 - [Akamai API endpoints API](https://apis.io/apis/akamai/akamai-api-endpoints-api/) — Get the list of API endpoints associated with a security policy.
 - [Akamai API privacy API](https://apis.io/apis/akamai/akamai-api-privacy-api/) — The API privacy API from Akamai — 1 operation(s) for api privacy.
@@ -169,12 +168,9 @@ Everything profiled for Akamai is published on APIs.io rather than in this repos
 - [Akamai Configuration: Evaluation hostnames API](https://apis.io/apis/akamai/akamai-configuration-evaluation-hostnames-api/) — Manage hostnames you're currently evaluating for a configuration version. If using Web Application Protector, manage hostnames currently in evaluation mode.…
 - [Akamai Configuration version diff API](https://apis.io/apis/akamai/akamai-configuration-version-diff-api/) — The Configuration version diff API from Akamai — 1 operation(s) for configuration version diff.
 - [Akamai Configuration version export API](https://apis.io/apis/akamai/akamai-configuration-version-export-api/) — Get comprehensive details about a security configuration version.
-- [Akamai Contracts and groups API](https://apis.io/apis/akamai/akamai-contracts-and-groups-api/) — The Contracts and groups API from Akamai — 4 operation(s) for contracts and groups.
-- [Akamai Contracts API](https://apis.io/apis/akamai/akamai-contracts-api/) — The Contracts API from Akamai — 1 operation(s) for contracts.
 - [Akamai Cookie Settings API](https://apis.io/apis/akamai/akamai-cookie-settings-api/) — The Cookie Settings API from Akamai — 1 operation(s) for cookie settings.
 - [Akamai CORS API](https://apis.io/apis/akamai/akamai-cors-api/) — The CORS API from Akamai — 1 operation(s) for cors.
 - [Akamai CP code API](https://apis.io/apis/akamai/akamai-cp-code-api/) — Purge by content provider (CP) code.
-- [Akamai CP codes API](https://apis.io/apis/akamai/akamai-cp-codes-api/) — The CP codes API from Akamai — 2 operation(s) for cp codes.
 - [Akamai Custom behaviors API](https://apis.io/apis/akamai/akamai-custom-behaviors-api/) — The Custom behaviors API from Akamai — 2 operation(s) for custom behaviors.
 - [Akamai Custom overrides API](https://apis.io/apis/akamai/akamai-custom-overrides-api/) — The Custom overrides API from Akamai — 2 operation(s) for custom overrides.
 - [Akamai Custom rule actions API](https://apis.io/apis/akamai/akamai-custom-rule-actions-api/) — Manage the actions contained in your custom rules. Use custom rules to handle scenarios not covered by the included standard rules or to quickly patch new…
@@ -187,7 +183,6 @@ Everything profiled for Akamai is published on APIs.io rather than in this repos
 - [Akamai EdgeWorker IDs API](https://apis.io/apis/akamai/akamai-edgeworker-ids-api/) — The EdgeWorker IDs API from Akamai — 4 operation(s) for edgeworker ids.
 - [Akamai EdgeWorkers API](https://apis.io/apis/akamai/akamai-edgeworkers-api/) — The EdgeWorkers API from Akamai — 1 operation(s) for edgeworkers.
 - [Akamai Elements API](https://apis.io/apis/akamai/akamai-elements-api/) — The Elements API from Akamai — 1 operation(s) for elements.
-- [Akamai Endpoints API](https://apis.io/apis/akamai/akamai-endpoints-api/) — The Endpoints API from Akamai — 10 operation(s) for endpoints.
 - [Akamai Enrollments API](https://apis.io/apis/akamai/akamai-enrollments-api/) — The Enrollments API from Akamai — 4 operation(s) for enrollments.
 - [Akamai Error responses API](https://apis.io/apis/akamai/akamai-error-responses-api/) — The Error responses API from Akamai — 2 operation(s) for error responses.
 - [Akamai Evasive path match API](https://apis.io/apis/akamai/akamai-evasive-path-match-api/) — Manage the evasive path match for your security configurations.
@@ -217,13 +212,10 @@ Everything profiled for Akamai is published on APIs.io rather than in this repos
 - [Akamai Onboarding: Activations and status API](https://apis.io/apis/akamai/akamai-onboarding-activations-and-status-api/) — Manage your onboardings' activations, and the activation history for each onboarding.
 - [Akamai Onboarding: Creation and settings API](https://apis.io/apis/akamai/akamai-onboarding-creation-and-settings-api/) — Manage onboardings and their settings.
 - [Akamai Onboarding: Post-activation validation API](https://apis.io/apis/akamai/akamai-onboarding-post-activation-validation-api/) — Manage your post-activation validations and CNAME your hostnames to Akamai in order to go live.
-- [Akamai Permission groups API](https://apis.io/apis/akamai/akamai-permission-groups-api/) — The Permission groups API from Akamai — 4 operation(s) for permission groups.
 - [Akamai Personally identifiable information API](https://apis.io/apis/akamai/akamai-personally-identifiable-information-api/) — The Personally identifiable information API from Akamai — 6 operation(s) for personally identifiable information.
 - [Akamai PII learning API](https://apis.io/apis/akamai/akamai-pii-learning-api/) — Manage settings for Personally Identifiable Information (PII) learning. With this feature, the network discovers PII on your behalf.
 - [Akamai Pragma settings API](https://apis.io/apis/akamai/akamai-pragma-settings-api/) — Manage the Pragma header settings for your security policies.
 - [Akamai Prefetch requests API](https://apis.io/apis/akamai/akamai-prefetch-requests-api/) — Manage your prefetch request protections. When enabled, your application firewall rules inspect internal requests, which are those between your origin and…
-- [Akamai Products API](https://apis.io/apis/akamai/akamai-products-api/) — The Products API from Akamai — 3 operation(s) for products.
-- [Akamai Properties API](https://apis.io/apis/akamai/akamai-properties-api/) — The Properties API from Akamai — 6 operation(s) for properties.
 - [Akamai Property activations API](https://apis.io/apis/akamai/akamai-property-activations-api/) — The Property activations API from Akamai — 2 operation(s) for property activations.
 - [Akamai Property hostnames API](https://apis.io/apis/akamai/akamai-property-hostnames-api/) — The Property hostnames API from Akamai — 3 operation(s) for property hostnames.
 - [Akamai Property version hostnames API](https://apis.io/apis/akamai/akamai-property-version-hostnames-api/) — The Property version hostnames API from Akamai — 1 operation(s) for property version hostnames.
@@ -261,12 +253,10 @@ Everything profiled for Akamai is published on APIs.io rather than in this repos
 - [Akamai Shared resources: Reputation profiles API](https://apis.io/apis/akamai/akamai-shared-resources-reputation-profiles-api/) — Manage your reputation profiles. Reputation protections identify potentially malicious IP addresses, scoring them based on prior interactions with other…
 - [Akamai SIEM settings API](https://apis.io/apis/akamai/akamai-siem-settings-api/) — Manage SIEM settings for your security configurations.
 - [Akamai Slow POST protections API](https://apis.io/apis/akamai/akamai-slow-post-protections-api/) — Manage your slow POST protection settings for your security policies.
-- [Akamai Subscriptions API](https://apis.io/apis/akamai/akamai-subscriptions-api/) — Manage the email subscriptions for features within a specific security configuration.
 - [Akamai URL/ARL API](https://apis.io/apis/akamai/akamai-url-arl-api/) — Purge by URL or by Akamai resource locator (ARL).
 - [Akamai URL protection policies API](https://apis.io/apis/akamai/akamai-url-protection-policies-api/) — Manage your URL protection policies.
 - [Akamai URL protection policy actions API](https://apis.io/apis/akamai/akamai-url-protection-policy-actions-api/) — Manage your URL protection settings for your security policies.
 - [Akamai Validations API](https://apis.io/apis/akamai/akamai-validations-api/) — The Validations API from Akamai — 1 operation(s) for validations.
-- [Akamai Versions API](https://apis.io/apis/akamai/akamai-versions-api/) — The Versions API from Akamai — 11 operation(s) for versions.
 - [Akamai WAF rules: Attack groups API](https://apis.io/apis/akamai/akamai-waf-rules-attack-groups-api/) — Manage your WAF attack groups.
 - [Akamai WAF rules: Evaluation Penalty box conditions API](https://apis.io/apis/akamai/akamai-waf-rules-evaluation-penalty-box-conditions-api/) — Manage the penalty box condition settings for your firewall rules.
 - [Akamai WAF rules: General settings API](https://apis.io/apis/akamai/akamai-waf-rules-general-settings-api/) — Manage your Web Application Firewall (WAF) rules and rule sets.
@@ -276,7 +266,18 @@ Everything profiled for Akamai is published on APIs.io rather than in this repos
 - [Akamai WAF rules: Tuning recommendations API](https://apis.io/apis/akamai/akamai-waf-rules-tuning-recommendations-api/) — Manage the tuning recommendations for your WAF attack groups.
 - [Akamai WAF rules: Update mode API](https://apis.io/apis/akamai/akamai-waf-rules-update-mode-api/) — Manage the mode used with your WAF rules. Your mode you set determines how your rule sets are updated.
 - [Akamai Watermark limits API](https://apis.io/apis/akamai/akamai-watermark-limits-api/) — The Watermark limits API from Akamai — 2 operation(s) for watermark limits.
+- [Akamai Property report API](https://apis.io/apis/akamai/akamai-property-report-api/) — Get information about your Adaptive Acceleration report for an Ion property.
+- [Akamai Activations API](https://apis.io/apis/akamai/akamai-activations-api/) — Manage your security configuration activations.
+- [Akamai Contracts and groups API](https://apis.io/apis/akamai/akamai-contracts-and-groups-api/) — The Contracts and groups API from Akamai — 4 operation(s) for contracts and groups.
+- [Akamai Contracts API](https://apis.io/apis/akamai/akamai-contracts-api/) — The Contracts API from Akamai — 1 operation(s) for contracts.
+- [Akamai CP codes API](https://apis.io/apis/akamai/akamai-cp-codes-api/) — The CP codes API from Akamai — 2 operation(s) for cp codes.
+- [Akamai Endpoints API](https://apis.io/apis/akamai/akamai-endpoints-api/) — The Endpoints API from Akamai — 10 operation(s) for endpoints.
 - [Akamai Graph QL API](https://apis.io/apis/akamai/akamai-graph-ql-api/) — The Graph QL API from Akamai — 1 operation(s) for graph ql.
+- [Akamai Permission Groups API](https://apis.io/apis/akamai/akamai-permission-groups-api/) — The Permission Groups API from Akamai — 4 operation(s) for permission groups.
+- [Akamai Products API](https://apis.io/apis/akamai/akamai-products-api/) — The Products API from Akamai — 3 operation(s) for products.
+- [Akamai Properties API](https://apis.io/apis/akamai/akamai-properties-api/) — The Properties API from Akamai — 6 operation(s) for properties.
+- [Akamai Subscriptions API](https://apis.io/apis/akamai/akamai-subscriptions-api/) — Manage the email subscriptions for features within a specific security configuration.
+- [Akamai Versions API](https://apis.io/apis/akamai/akamai-versions-api/) — The Versions API from Akamai — 11 operation(s) for versions.
 
 ### Published properties
 
@@ -336,6 +337,12 @@ The data models the API reads and writes.
 Data models expressed in JSON Structure.
 
 - [Akamai Structure](https://apis.io/json-structure/akamai/akamai-structure/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Akamai Context](https://apis.io/jsonld/akamai/akamai-context/)
 
 #### Vocabulary (1)
 
@@ -414,11 +421,12 @@ OpenAPI overlays, including conversational phrasing for each operation.
 - [Akamai Edgeworkers V1 Overlay](https://apis.io/overlays/akamai/akamai-edgeworkers-v1-overlay/)
 - [Akamai Papi V1 Overlay](https://apis.io/overlays/akamai/akamai-papi-v1-overlay/)
 
-#### Governance rules (2)
+#### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
 
 - [Akamai — jsonschema rules](https://apis.io/rules/akamai/akamai-jsonschema-spectral-rules/)
+- [Akamai API Rules](https://apis.io/rules/akamai/akamai-rules/)
 - [Akamai API Rules](https://apis.io/rules/akamai/akamai-spectral-rules/)
 
 #### Security (2)
